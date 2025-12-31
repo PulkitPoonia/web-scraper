@@ -1,0 +1,27 @@
+{
+  "name": "js-example",
+  "version": "1.0.0",
+  "description": "",
+  "main": "example.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@mendable/firecrawl-js": "^4.3.4",
+    "axios": "^1.13.2",
+    "firecrawl": "^4.3.4",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5",
+    "uuid": "^10.0.0",
+    "ws": "^8.18.3",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "tsx": "^4.9.3"
+  }
+}
